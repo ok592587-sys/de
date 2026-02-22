@@ -1,0 +1,8 @@
+{
+  "name": "Smart ESG Advisor Platform",
+  "description": "An AI-powered environmental, social, and governance (ESG) assessment platform that helps organizations extract controls from frameworks, upload disclosures, and receive AI-driven compliance scoring and advisory reports based on global standards like GRI, TCFD, and ISSB.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
